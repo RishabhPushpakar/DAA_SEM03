@@ -1,0 +1,44 @@
+CYBERLOG — CURRENT C++17 BUILD / MANUAL ACCEPTANCE CHECKS
+
+1. Start the Windows desktop build.
+   Expected: CyberLog Security Operations Center dashboard opens in a dark theme.
+
+2. Load Mixed demonstration.
+   Expected: the event table shows the mixed dataset (282 records in the supplied package).
+
+3. Click Detect threats.
+   Expected: alert rows populate with timestamp, source, target, category, severity,
+   risk score, rule ID and evidence. The KPI cards and signature insights update.
+
+4. Load Normal operation, then Detect threats.
+   Expected: 100 synthetic events and 0 rule alerts.
+
+5. Load Capacity shock, then Detect threats.
+   Expected: 58 synthetic events and 5 alerts.
+
+6. Load Large-data stress, then Detect threats.
+   Expected: 10,000 synthetic events and 47 alerts.
+
+7. Click Sort by risk.
+   Expected: alerts are displayed in non-increasing rule-based risk order.
+
+8. Click Dijkstra paths.
+   Expected: shortest abstract movement costs from host 1 are displayed for the supplied host graph.
+
+9. Click Benchmarks.
+   Expected: strategy timings and estimated auxiliary memory are shown; benchmark CSV is written to results/.
+
+10. Click Export CSV.
+    Expected: results/security_alerts.csv is created with alert details.
+
+11. Click DAA Algorithm Lab.
+    Expected: representative divide-and-conquer, greedy, graph, DP, backtracking,
+    branch-and-bound, flow, matching, CRT and string-matching examples execute.
+
+12. Click sidebar shortcuts: Event explorer, Threat analytics, Pattern matching,
+    Graph analysis and Performance lab.
+    Expected: each shortcut opens its associated view/action.
+
+Note: All supplied datasets are synthetic. Runtime and benchmark values depend on
+computer hardware and compiler settings. The project is an educational offline prototype,
+not a live traffic monitor or automated blocking system.

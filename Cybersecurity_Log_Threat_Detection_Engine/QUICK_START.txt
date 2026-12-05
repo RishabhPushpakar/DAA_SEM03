@@ -1,0 +1,36 @@
+CYBERSECURITY LOG THREAT DETECTION ENGINE — QUICK START
+
+PROJECT LANGUAGE: C++17
+DESKTOP UI: Native Windows Win32 GUI (dark SOC dashboard)
+PORTABLE MODE: Command-line interface
+
+WINDOWS DESKTOP GUI
+1. Extract the complete ZIP file. Do not move the data/ folder out of the project.
+2. Install MinGW-w64 (GCC with C++17 support) and ensure g++ is on PATH.
+3. Open the extracted project folder.
+4. Double-click build_windows.bat. The current source builds the dark CyberLog SOC dashboard with KPI cards, event table, signature insights and host-network summary.
+5. In the app, select Mixed demonstration and click Load.
+6. Click Detect Threats, then Sort by Risk.
+7. Click Dijkstra Paths, Benchmarks, and DAA Algorithm Lab.
+8. Click Export CSV to save results/security_alerts.csv.
+
+PORTABLE CLI (WINDOWS)
+Run run_cli_windows.bat from the project folder.
+
+LINUX / MACOS
+Run: make
+Run: ./CyberLogEngine
+Test: make test
+
+THREE REQUIRED DEMONSTRATION SCENARIOS
+- data/scenario_normal.csv: 100 events; expected 0 alerts.
+- data/scenario_shock.csv: 58 events; expected 5 alerts.
+- data/stress_logs.csv: 10,000 events; expected 47 alerts.
+
+IMPORTANT
+- All supplied log datasets are synthetic. This is an educational offline prototype.
+- Risk is a heuristic priority score, not a probability.
+- Dijkstra uses abstract directed movement costs; it does not prove an exploit path.
+- The app does not monitor live traffic, isolate hosts, or block connections.
+- The native Windows GUI source is included but was not compiled or launched in the Linux build environment.
+- Re-run benchmarks on the presentation laptop; timings depend on the computer and compiler.

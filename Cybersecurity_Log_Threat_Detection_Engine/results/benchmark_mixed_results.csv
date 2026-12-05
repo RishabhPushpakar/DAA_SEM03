@@ -1,0 +1,7 @@
+operation,strategy,input_size,milliseconds,operations,estimated_auxiliary_bytes,note
+Pattern matching,Naive Matching,282,0.672943,461680,0,40 identical searches; matches=40; output equivalent to Naive=yes; memory is an algorithmic estimate
+Pattern matching,Rabin-Karp,282,4.14274,461680,24,40 identical searches; matches=40; output equivalent to Naive=yes; memory is an algorithmic estimate
+Pattern matching,Finite Automaton,282,1.27132,461680,14336,40 identical searches; matches=40; output equivalent to Naive=yes; memory is an algorithmic estimate
+Pattern matching,KMP,282,0.534084,461680,56,40 identical searches; matches=40; output equivalent to Naive=yes; memory is an algorithmic estimate
+Sorting,Merge Sort,282,0.320513,28200,1128,100 identical sorts; sorted output validated=yes; memory is an algorithmic estimate
+Sorting,Quick Sort,282,0.162115,28200,40,100 identical sorts; sorted output validated=yes; memory is an algorithmic estimate

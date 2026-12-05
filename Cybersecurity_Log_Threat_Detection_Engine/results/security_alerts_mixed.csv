@@ -1,0 +1,9 @@
+alert_id,timestamp,category,source_host,destination_host,severity,event_count,risk_score,rule,evidence,recommendation,evidence_event_ids
+8,1700001216,Port-scan behaviour,5,2,4,9,105,COR-002,9 distinct destination ports probed within 30 seconds; source host 5,Apply connection throttling and review firewall exposure,1087;1088;1089;1090;1091;1092;1093;1094;1095
+7,1700001035,Brute-force login pattern,7,2,4,6,90,COR-001,6 failed login events from host 7 inside 60 seconds; event IDs 1081;1082;1083;1084;1085;1086,Temporarily rate-limit the source and require account verification,1081;1082;1083;1084;1085;1086
+6,1700001740,Possible data exfiltration,1,3,5,1,75,SIG-007,Event 1102: DATA_EXFILTRATION outbound transfer volume exceeded baseline,Review outbound transfer and restrict the destination,1102
+5,1700001660,Privilege escalation indicator,2,3,5,1,75,SIG-006,Event 1100: PRIVILEGE_ESCALATION user changed to administrator,Revoke unexpected privilege changes and audit the account,1100
+4,1700001620,Malware indicator,6,3,5,1,75,SIG-005,Event 1099: MALWARE signature matched in temporary directory,Quarantine the affected host and preserve evidence,1099
+2,1700001540,Authentication bypass pattern,1,3,5,1,75,SIG-002,Event 1097: Request contained OR 1=1 authentication bypass pattern,Reject the request and review authentication controls,1097
+1,1700001500,SQL injection attempt,1,3,5,1,75,SIG-001,"Event 1096: SQL_INJECTION detected: UNION SELECT username,password FROM users",Block the request and inspect the web application input path,1096
+3,1700001580,Suspicious command execution,6,3,4,1,65,SIG-004,Event 1098: SUSPICIOUS_POWERSHELL encoded command execution,Isolate the endpoint pending process inspection,1098
